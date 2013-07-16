@@ -11,3 +11,10 @@ Better:
 - foo = "bar"\
         "baz"
 ```
+
+### Running DDL commands from a console
+```irb(main):006:0> ActiveRecord::Migration.create_table do |t|
+  t.string :user
+  t.string :email
+done
+```
