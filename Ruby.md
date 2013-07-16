@@ -14,8 +14,8 @@ Better:
 
 ### Running DDL commands from a console
 ```ruby
-irb(main):006:0> ActiveRecord::Migration.create_table do |t|
-  t.string :user
+irb(main):006:0> ActiveRecord::Migration.create_table :users do |t|
+  t.string :username
   t.string :email
 done
 ```
