@@ -5,3 +5,6 @@
 
 ### Database Resources
 - [[Postgres]]
+
+### Linux Resources
+- [[Shell Scripting]]
