@@ -3,3 +3,9 @@ Select all tables:
 
 Run a query from the command line:
 - `psql -hlocalhost -Uusername database -c "SELECT * FROM table"`
+
+Pids of connected clients:
+- `select * from pg_stat_activity`
+
+Drop a database:
+- `dropdb $dbname -U$user -h$host`
