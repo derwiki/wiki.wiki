@@ -9,3 +9,6 @@ Pids of connected clients:
 
 Drop a database:
 - `dropdb $dbname -U$user -h$host`
+
+Start server (OS X):
+- `pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start`
