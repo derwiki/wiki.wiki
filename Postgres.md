@@ -12,3 +12,6 @@ Drop a database:
 
 Start server (OS X):
 - `pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start`
+
+Select WEEK from `created_at`:
+- `SELECT COUNT(*), EXTRACT(YEAR FROM created_at) ||  EXTRACT(WEEK FROM created_at)`
