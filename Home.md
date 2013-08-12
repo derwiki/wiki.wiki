@@ -8,3 +8,6 @@
 
 ### Linux Resources
 - [[Shell Scripting]]
+
+### OS X
+- [[OS X]] - iTerm2 setup
