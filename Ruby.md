@@ -34,3 +34,10 @@ Class.new(ActiveSupport::LogSubscriber) do
   end
 end.attach_to :active_record
 ```
+
+### Determining at runtime which method is being invoked
+http://ruby-doc.org/core-2.0.0/Object.html#method-i-method
+```ruby
+1.9.3p448 :005 > User.first.method(:city)
+ => #<Method: User::Guest(User)#city>
+```
