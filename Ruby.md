@@ -49,3 +49,12 @@ Rails.application.routes.default_url_options[:host] = 'localhost:3000'
 h = Rails.application.routes.url_helpers
 h.user_url
 ```
+
+##### Parsing HTML with Nokogiri
+```ruby
+require 'open-uri'
+require 'nokogiri'
+doc = Nokogiri::HTML(open(url))
+doc.css('.hero-unit').content
+doc.css('.hero-unit').first[class]
+```
