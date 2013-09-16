@@ -41,3 +41,11 @@ http://ruby-doc.org/core-2.0.0/Object.html#method-i-method
 1.9.3p448 :005 > User.first.method(:city)
  => #<Method: User::Guest(User)#city>
 ```
+
+### Rake Tasks
+##### Using URL helpers
+```ruby
+Rails.application.routes.default_url_options[:host] = 'localhost:3000'
+h = Rails.application.routes.url_helpers
+h.user_url
+```
