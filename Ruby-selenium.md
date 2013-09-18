@@ -9,9 +9,9 @@ end
 ```ruby
 wait.until do
   @driver.execute_script(<<-JAVASCRIPT.strip_heredoc)
-    typeof(app) !== 'undefined' && \
-    typeof(app.mapView) !== 'undefined' && \
-    typeof(app.mapView.map) !== 'undefined';
+    return typeof(app) !== 'undefined' && \
+           typeof(app.mapView) !== 'undefined' && \
+           typeof(app.mapView.map) !== 'undefined';
   JAVASCRIPT
 end
 ```
