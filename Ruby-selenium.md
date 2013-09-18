@@ -1,5 +1,3 @@
-# Ruby Selenium
-
 #### Shorthand `wait`
 ```ruby
 def wait(timeout = 10)
