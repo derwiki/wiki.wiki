@@ -14,3 +14,6 @@ rsync --partial --progress -av src1/ src2/ src3/ dest/
 ```bash
 grep -Eo '200 OK in (\d{1,4})ms' log/development.log | sed 's/200 OK in //' | sed 's/ms//'
 ```
+
+#### Summing a list of numbers
+```awk '{s+=$1} END {print s}'```
