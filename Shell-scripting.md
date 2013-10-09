@@ -17,3 +17,9 @@ grep -Eo '200 OK in (\d{1,4})ms' log/development.log | sed 's/200 OK in //' | se
 
 #### Summing a list of numbers
 ```awk '{s+=$1} END {print s}'```
+
+#### Find git repositories in a directory
+```bash
+find . -type d -name .git [-maxdepth 2]
+```
+`-maxdepth X` will limit the depth traversal to X directories, useful for speeding things up if you can make this assumption about where the repository is.
