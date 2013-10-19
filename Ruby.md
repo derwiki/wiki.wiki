@@ -42,6 +42,23 @@ http://ruby-doc.org/core-2.0.0/Object.html#method-i-method
  => #<Method: User::Guest(User)#city>
 ```
 
+### %-Notation for Literals
+```
+%q[ ]	Non-interpolated String (except for \\ \[ and \])
+%Q[ ]	Interpolated String (default)
+%r[ ]	Interpolated Regexp (flags can appear after the closing delimiter)
+%i[ ]	Non-interpolated Array of symbols, separated by whitespace (after Ruby 2.0)
+%I[ ]	Interpolated Array of symbols, separated by whitespace (after Ruby 2.0)
+%w[ ]	Non-interpolated Array of words, separated by whitespace
+%W[ ]	Interpolated Array of words, separated by whitespace
+%x[ ]	Interpolated shell command
+```
+Ex:
+```
+irb(main):001:0> %i[apples bananas]
+=> [:apples, :bananas]
+```
+
 ### Rake Tasks
 ##### Using URL helpers
 ```ruby
