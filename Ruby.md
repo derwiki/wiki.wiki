@@ -59,6 +59,22 @@ irb(main):001:0> %i[apples bananas]
 => [:apples, :bananas]
 ```
 
+### Pretty Print
+```ruby
+require 'json'
+my_json = { :array => [1, { :sample => "hash"} ], :foo => "bar" }
+puts JSON.pretty_generate(my_json) 
+{
+  "array": [
+    1,
+    {
+      "sample": "hash"
+    }
+  ],
+  "foo": "bar"
+}
+```
+
 ### Rake Tasks
 ##### Using URL helpers
 ```ruby
