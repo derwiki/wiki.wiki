@@ -75,6 +75,14 @@ puts JSON.pretty_generate(my_json)
 }
 ```
 
+### map with index (and adjust offset)
+```ruby
+irb(main):002:0> %w(a b c).map.with_index.to_a
+=> [["a", 0], ["b", 1], ["c", 2]
+irb(main):003:0> %w(a b c).map.with_index(3).to_a
+=> [["a", 3], ["b", 4], ["c", 5]
+```
+
 ### Rake Tasks
 ##### Using URL helpers
 ```ruby
