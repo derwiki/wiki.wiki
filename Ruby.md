@@ -102,3 +102,4 @@ doc.css('.hero-unit').first[class]
 
 [localhost with referer](http://localhost:2999/)
 [staging with referer](https://staging.cameralends.com/)
+[prod with bad gear id](https://www.cameralends.com/gear/canon-18-55mm-f-3-5)/)
