@@ -101,3 +101,4 @@ doc.css('.hero-unit').first[class]
 ```
 
 [localhost with referer](http://localhost:2999/)
+[staging with referer](https://staging.cameralends.com/)
