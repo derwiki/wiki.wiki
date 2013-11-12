@@ -99,3 +99,5 @@ doc = Nokogiri::HTML(open(url))
 doc.css('.hero-unit').content
 doc.css('.hero-unit').first[class]
 ```
+
+[localhost with referer](http://localhost:2999/)
