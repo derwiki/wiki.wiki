@@ -14,3 +14,6 @@
 
 ### OS X
 - [[OS X]] - iTerm2 setup
+
+### Performance
+- [[Rails Performance]] - General resources for speeding up Rails applications
