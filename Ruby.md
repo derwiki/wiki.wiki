@@ -83,6 +83,11 @@ irb(main):003:0> %w(a b c).map.with_index(3).to_a
 => [["a", 3], ["b", 4], ["c", 5]
 ```
 
+### Convert Array into group-by count
+```ruby
+arr.inject(Hash.new(0)) { |h, e| h[e] += 1 ; h }
+```
+
 ### Rake Tasks
 ##### Using URL helpers
 ```ruby
