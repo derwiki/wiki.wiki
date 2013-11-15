@@ -1,0 +1,1 @@
+* [`request-log-analyzer` gem](https://github.com/wvanbergen/request-log-analyzer/) - Useful for performing offline log analysis to find how your application is performing for real traffic.
