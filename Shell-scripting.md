@@ -22,3 +22,13 @@ grep -Eo '200 OK in (\d{1,4})ms' log/development.log | sed 's/200 OK in //' | se
 ```find . -type d -name .git [-maxdepth 2]```
 
 `-maxdepth X` will limit the depth traversal to X directories, useful for speeding things up if you can make this assumption about where the repository is.
+
+#### All shell expansions
+[Bash Reference: Shell Expansions](https://www.gnu.org/software/bash/manual/bashref.html#Shell-Expansions)
+* brace expansion
+* tilde expansion
+* parameter and variable expansion
+* command substitution
+* arithmetic expansion
+* word splitting
+* filename expansion
