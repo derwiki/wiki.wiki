@@ -88,6 +88,11 @@ irb(main):003:0> %w(a b c).map.with_index(3).to_a
 arr.inject(Hash.new(0)) { |h, e| h[e] += 1 ; h }
 ```
 
+### Timing Execution Duration
+```ruby
+Benchmark.measure { method_call }.real
+```
+
 ### Rake Tasks
 ##### Using URL helpers
 ```ruby
