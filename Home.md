@@ -11,6 +11,7 @@
 
 ### Linux Resources
 - [[Shell Scripting]]
+- [[Readline Shortcuts]] - `Ctrl-a` and all it's brethren
 
 ### OS X
 - [[OS X]] - iTerm2 setup
