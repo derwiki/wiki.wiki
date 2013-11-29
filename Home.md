@@ -1,4 +1,4 @@
-## Welcome to the derwiki wiki!
+# Derwiki-wiki-wiki
 
 ### Programming Resources
 - [[Ruby]]
