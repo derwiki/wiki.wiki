@@ -6,7 +6,7 @@ gem 'rails', '4.0.2'
 gem 'actionpack-action_caching' # fast caching for entire controller actions
 gem 'haml-rails'
 gem 'sass-rails', '~> 4.0.0'
-gem 'coffee-rails', '~> 4.0.0'
+gem 'bootstrap-sass', '~> 3.0.3.0'
 gem 'jquery-rails'
 gem 'turbolinks'
 
@@ -15,6 +15,9 @@ gem 'uglifier', '>= 1.3.0'
 gem 'jbuilder', '~> 1.2'
 gem 'devise'
 gem 'stripe'
+
+# Potentially removable
+gem 'coffee-rails', '~> 4.0.0'
 
 group :doc do
   # bundle exec rake doc:rails generates the API under doc/api.
@@ -25,10 +28,11 @@ group :development do
   gem 'email_preview'
   gem 'pry-rails'
   gem 'sqlite3'
+  gem 'erb2haml'
 end
 
 group :test do
-  gem 'rspec-rails'
+  gem 'rspec-rails', '~> 3.0.0.beta'
   gem 'factory_girl_rails'
   gem 'rr', require: false
   gem 'webmock'
@@ -40,7 +44,4 @@ group :production do
   gem 'rails_12factor'
   gem 'unicorn'
 end
-
-# Use ActiveModel has_secure_password
-# gem 'bcrypt-ruby', '~> 3.1.2'
 ```
