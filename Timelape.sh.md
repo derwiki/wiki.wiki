@@ -23,3 +23,5 @@ function capture()
   gphoto2 -I 15 --capture-image-and-download --filename="%Y%m%d%H%M%S.jpg"         
 }
 ```
+
+To install `mjpeg` on OS X, run `brew install mjpegtools`.
