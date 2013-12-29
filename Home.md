@@ -19,3 +19,6 @@
 
 ### Performance
 - [[Rails Performance]] - General resources for speeding up Rails applications
+
+### Photography Related
+- [[Timelape.sh]] - Code snippets to aide with stitching together a timelapse movie
