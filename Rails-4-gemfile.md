@@ -8,13 +8,13 @@ gem 'haml-rails'
 gem 'sass-rails', '~> 4.0.0'
 gem 'bootstrap-sass', '~> 3.0.3.0'
 gem 'jquery-rails'
-gem 'turbolinks'
 
 # Other gems
 gem 'uglifier', '>= 1.3.0'
 gem 'jbuilder', '~> 1.2'
 gem 'devise'
 gem 'stripe'
+gem 'meta-tags-helpers', '~> 0.2.0'
 
 # Potentially removable
 gem 'coffee-rails', '~> 4.0.0'
@@ -25,10 +25,12 @@ group :doc do
 end
 
 group :development do
+  gem 'better_errors'
+  gem 'binding_of_caller' # REPL in better_errors
   gem 'email_preview'
+  gem 'erb2haml'
   gem 'pry-rails'
   gem 'sqlite3'
-  gem 'erb2haml'
 end
 
 group :test do
