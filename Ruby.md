@@ -110,6 +110,10 @@ doc.css('.hero-unit').content
 doc.css('.hero-unit').first[class]
 ```
 
-[localhost with referer](http://localhost:2999/)
-[staging with referer](https://staging.cameralends.com/)
-[prod with bad gear id](https://www.cameralends.com/gear/canon-18-55mm-f-3-5)/)
+##### Querystring / URL Parameter Encoding and Decoding
+```ruby
+irb(main):001:0> query_string = { a: 1 }.to_query
+=> "a=1"
+irb(main):002:0> Rack::Utils.parse_nested_query(query_string)
+=> {:a=>1}
+```
