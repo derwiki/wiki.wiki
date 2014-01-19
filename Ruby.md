@@ -88,6 +88,14 @@ irb(main):003:0> %w(a b c).map.with_index(3).to_a
 arr.inject(Hash.new(0)) { |h, e| h[e] += 1 ; h }
 ```
 
+### Querystring / URL Parameter Encoding and Decoding
+```ruby
+irb(main):001:0> query_string = { a: 1 }.to_query
+=> "a=1"
+irb(main):002:0> Rack::Utils.parse_nested_query(query_string)
+=> {:a=>1}
+```
+
 ### Timing Execution Duration
 ```ruby
 Benchmark.measure { method_call }.real
@@ -108,12 +116,4 @@ require 'nokogiri'
 doc = Nokogiri::HTML(open(url))
 doc.css('.hero-unit').content
 doc.css('.hero-unit').first[class]
-```
-
-##### Querystring / URL Parameter Encoding and Decoding
-```ruby
-irb(main):001:0> query_string = { a: 1 }.to_query
-=> "a=1"
-irb(main):002:0> Rack::Utils.parse_nested_query(query_string)
-=> {:a=>1}
 ```
