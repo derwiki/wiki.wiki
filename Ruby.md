@@ -88,6 +88,12 @@ irb(main):003:0> %w(a b c).map.with_index(3).to_a
 arr.inject(Hash.new(0)) { |h, e| h[e] += 1 ; h }
 ```
 
+### Index Array of Hashes by Key
+```ruby
+listings.index_by { |listing| listing['listing_id'] }
+```
+[http://apidock.com/rails/Enumerable/index_by](http://apidock.com/rails/Enumerable/index_by)
+
 ### Querystring / URL Parameter Encoding and Decoding
 ```ruby
 irb(main):001:0> query_string = { a: 1 }.to_query
