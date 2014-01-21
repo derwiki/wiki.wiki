@@ -102,6 +102,10 @@ irb(main):002:0> Rack::Utils.parse_nested_query(query_string)
 => {:a=>1}
 ```
 
+### Convert newlines to `<br />`s
+`simple_format(object.description)`
+[http://api.rubyonrails.org/classes/ActionView/Helpers/TextHelper.html#M001719](http://api.rubyonrails.org/classes/ActionView/Helpers/TextHelper.html#M001719)
+
 ### Timing Execution Duration
 ```ruby
 Benchmark.measure { method_call }.real
