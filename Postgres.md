@@ -15,3 +15,14 @@ Start server (OS X):
 
 Select WEEK from `created_at`:
 - `SELECT COUNT(*), EXTRACT(YEAR FROM created_at) ||  EXTRACT(WEEK FROM created_at)`
+
+### Common Problems
+```
+psql: could not connect to server: No such file or directory
+    Is the server running locally and accepting
+    connections on Unix domain socket "/var/pgsql_socket/.s.PGSQL.5432"?
+```
+Solution:
+```
+PGHOST=localhost PGUSER=username psql databasename
+```
