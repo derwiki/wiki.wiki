@@ -16,6 +16,9 @@ Start server (OS X):
 Select WEEK from `created_at`:
 - `SELECT COUNT(*), EXTRACT(YEAR FROM created_at) ||  EXTRACT(WEEK FROM created_at)`
 
+Grant create db permission to user:
+`ALTER USER user CREATEDB`
+
 ### Common Problems
 ```
 psql: could not connect to server: No such file or directory
