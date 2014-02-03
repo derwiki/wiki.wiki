@@ -2,6 +2,7 @@
 
 ### Programming Resources
 - [[Ruby]]
+- [[Rails]]
 - [[Ruby Selenium]] - Sauce Labs
 - [[Rspec]]
 - [[Javascript]] - pure JS, not jQuery
