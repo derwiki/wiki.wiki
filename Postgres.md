@@ -17,7 +17,11 @@ Select WEEK from `created_at`:
 - `SELECT COUNT(*), EXTRACT(YEAR FROM created_at) ||  EXTRACT(WEEK FROM created_at)`
 
 Grant create db permission to user:
-`ALTER USER user CREATEDB`
+```sql
+postgres=# alter user hired with superuser ;
+postgres=# grant all privileges on database hired_development to hired ;
+postgres=# # create database hired_development owner hired ;
+```
 
 ### Common Problems
 ```
