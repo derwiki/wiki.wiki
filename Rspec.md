@@ -66,3 +66,9 @@ response.body.should have_link("Foo")
 response.body.should have_link("Foo", :href=>"googl.com")
 response.body.should have_no_link("Foo", :href=>"google.com")
 ```
+
+#### Full exceptions from RSpec failures
+Give full backtrace of crash, even if it's in a gem
+```
+rspec --backtrace --colour spec/
+```
