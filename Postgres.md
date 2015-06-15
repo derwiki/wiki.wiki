@@ -4,6 +4,7 @@ Select all tables:
 Run a query from the command line to CSV:
 - `psql -hlocalhost -Uusername database -A -F"," -c "SELECT * FROM table"`
 
+Show active connection pids
 - `select * from pg_stat_activity`
 
 Drop a database:
