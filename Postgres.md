@@ -1,10 +1,9 @@
 Select all tables:
 - `SELECT * FROM pg_catalog.pg_tables`
 
-Run a query from the command line:
-- `psql -hlocalhost -Uusername database -c "SELECT * FROM table"`
+Run a query from the command line to CSV:
+- `psql -hlocalhost -Uusername database -A -F"," -c "SELECT * FROM table"`
 
-Pids of connected clients:
 - `select * from pg_stat_activity`
 
 Drop a database:
