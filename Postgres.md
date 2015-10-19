@@ -23,6 +23,8 @@ postgres=# grant all privileges on database hired_development to hired ;
 postgres=# # create database hired_development owner hired ;
 ```
 
+All permissions: http://www.postgresql.org/docs/8.2/static/sql-alterrole.html
+
 ### Common Problems
 ```
 psql: could not connect to server: No such file or directory
