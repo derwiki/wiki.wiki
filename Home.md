@@ -12,6 +12,8 @@
 
 ### Database Resources
 - [[Postgres]]
+- [[MySQL]]
+- [[Redshift]]
 
 ### Linux Resources
 - [[Shell Scripting]]
