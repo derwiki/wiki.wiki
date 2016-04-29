@@ -4,6 +4,7 @@
 - [[Ruby]]
 - [[Rails]]
 - [[Ruby Selenium]] - Sauce Labs
+- [[React]]
 - [[Rspec]]
 - [[Javascript]] - pure JS, not jQuery
 - [[Rails 4 Gemfile]] - sane starting points for a Heroku Rails 4 app
