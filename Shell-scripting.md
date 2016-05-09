@@ -32,3 +32,8 @@ grep -Eo '200 OK in (\d{1,4})ms' log/development.log | sed 's/200 OK in //' | se
 * arithmetic expansion
 * word splitting
 * filename expansion
+
+#### Strip newlines
+```
+tr --delete '\n' < input.txt > output.txt
+```
