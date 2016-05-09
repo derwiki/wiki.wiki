@@ -19,6 +19,7 @@
 ### Linux Resources
 - [[Shell Scripting]]
 - [[Readline Shortcuts]] - `Ctrl-a` and all it's brethren
+- [[Heroku Resources]]
 
 ### OS X
 - [[OS X]] - iTerm2 setup
