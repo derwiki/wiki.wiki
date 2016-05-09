@@ -22,6 +22,7 @@
 
 ### OS X
 - [[OS X]] - iTerm2 setup
+- [[Video Tools]] - Command line snippets for creating and manipulating videos
 
 ### Performance
 - [[Rails Performance]] - General resources for speeding up Rails applications
