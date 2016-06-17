@@ -3,6 +3,12 @@ Select all tables:
 
 Run a query from the command line to CSV:
 - `psql -hlocalhost -Uusername database -A -F"," -c "SELECT * FROM table"`
+- `\copy (SELECT * FROM table) TO '/tmp/test.csv' WITH CSV`
+Note: `copy` dumps the file server-side, but `\copy` dumps the file locally
+
+Load CSV file into a table:
+- `COPY table FROM '/tmp/test.csv' DELIMITER ',' CSV`
+
 
 Show active connection pids
 - `select * from pg_stat_activity`
