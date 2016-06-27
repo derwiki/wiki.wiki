@@ -1,14 +1,21 @@
 Select all tables:
 - `SELECT * FROM pg_catalog.pg_tables`
 
-Run a query from the command line to CSV:
-- `psql -hlocalhost -Uusername database -A -F"," -c "SELECT * FROM table"`
-- `\copy (SELECT * FROM table) TO '/tmp/test.csv' WITH CSV`
-Note: `copy` dumps the file server-side, but `\copy` dumps the file locally
+Query a remote server and output results to STDOUT:
+```
+psql -hlocalhost -Uusername database -A -F"," -c "SELECT * FROM table"
+```
+
+Query a remote server and output results to local CSV:
+```
+\copy (SELECT * FROM table) TO '/tmp/test.csv' WITH CSV [HEADER]
+```
+_Note: `copy` dumps the file server-side, but `\copy` dumps the file locally_
 
 Load CSV file into a table:
-- `COPY table FROM '/tmp/test.csv' DELIMITER ',' CSV`
-
+```
+COPY table FROM '/tmp/test.csv' DELIMITER ',' CSV
+```
 
 Show active connection pids
 - `select * from pg_stat_activity`
