@@ -37,3 +37,8 @@ grep -Eo '200 OK in (\d{1,4})ms' log/development.log | sed 's/200 OK in //' | se
 ```
 tr --delete '\n' < input.txt > output.txt
 ```
+
+#### Subdirectories larger than 500mb
+```
+du -k . | awk '$1 > 500000'
+```
