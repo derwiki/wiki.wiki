@@ -48,3 +48,8 @@ Solution:
 ```
 PGHOST=localhost PGUSER=username psql databasename
 ```
+
+### aggregate by timestamp rounded to day
+```
+select date_trunc('day', updated_at) as d, count(*) as c from (select * from orders  where orders.created_at > NOW() - interval '2 month') as orders group by d order by c;
+```
