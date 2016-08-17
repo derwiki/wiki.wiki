@@ -53,3 +53,14 @@ PGHOST=localhost PGUSER=username psql databasename
 ```
 select date_trunc('day', updated_at) as d, count(*) as c from (select * from orders  where orders.created_at > NOW() - interval '2 month') as orders group by d order by c;
 ```
+
+### manually start/stop on OSX via Brew install
+Start manually:
+```
+pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
+```
+
+Stop manually:
+```
+pg_ctl -D /usr/local/var/postgres stop -s -m fast
+````
