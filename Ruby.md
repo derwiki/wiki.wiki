@@ -85,7 +85,11 @@ irb(main):003:0> %w(a b c).map.with_index(3).to_a
 
 ### Convert Array into group-by count
 ```ruby
-arr.inject(Hash.new(0)) { |h, e| h[e] += 1 ; h }
+module Array
+  def histogram
+    self.inject(Hash.new(0)) { |h, e| h[e] += 1 ; h }.sort_by(&:last)
+  end
+end
 ```
 
 ### Index Array of Hashes by Key
