@@ -10,6 +10,7 @@
 - [[Rails 4 Gemfile]] - sane starting points for a Heroku Rails 4 app
 - [CSS nth-child Recipes](http://css-tricks.com/useful-nth-child-recipies/)
 - [Rails Is A Ghetto](http://harmful.cat-v.org/software/ruby/rails/is-a-ghetto)
+- [[Regexes]] - Useful tips, patterns, and common regexes
 
 ### Database Resources
 - [[Postgres]]
