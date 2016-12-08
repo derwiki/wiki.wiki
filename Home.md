@@ -11,6 +11,9 @@
 - [CSS nth-child Recipes](http://css-tricks.com/useful-nth-child-recipies/)
 - [Rails Is A Ghetto](http://harmful.cat-v.org/software/ruby/rails/is-a-ghetto)
 - [[Regexes]] - Useful tips, patterns, and common regexes
+- [EC2 Instance Types](http://www.ec2instances.info/)
+- [strftime format](strfti.me)
+- [crontab guru](crontab.guru)
 
 ### Database Resources
 - [[Postgres]]
