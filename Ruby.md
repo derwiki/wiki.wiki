@@ -1,4 +1,21 @@
-### Multiline strings in Ruby:
+### Removing non-ASCII characters from a string
+This often comes up around regexes, storing in the database, etc.
+```ruby
+# must convert to another encoding before back to UTF-8 else no-op
+s.encode("UTF-16be", :invalid=>:replace, :replace=>"?").encode('UTF-8');
+
+# convert to multibyte characters and then back
+s.mb_chars.tidy_bytes.to_s
+
+# scrub
+s.scrub
+
+# delete null bytes
+s.delete("\u0000")
+```
+
+
+### Multiline strings in Ruby
 
 Good:
 ```ruby
