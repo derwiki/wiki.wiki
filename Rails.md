@@ -32,3 +32,8 @@ If you have an ordered list of ids but need it to be a relation with the same or
       order(order_by.join(" "))
     end
 ```
+
+### Restart unicorn manually
+```bash
+kill -s USR2 `cat /www/app/shared/pids/unicorn.pid`
+```
