@@ -10,6 +10,12 @@ fi
 rsync --partial --progress -av src1/ src2/ src3/ dest/
 ```
 
+#### `rsync` between two hard drives
+Useful for mirroring one drive to another
+```bash
+time rsync --partial -av /Volumes/src/* /Volumes/dst
+```
+
 #### Extract response times from Rails log
 ```bash
 grep -Eo '200 OK in (\d{1,4})ms' log/development.log | sed 's/200 OK in //' | sed 's/ms//'
