@@ -132,6 +132,20 @@ irb(main):002:0> Rack::Utils.parse_nested_query(query_string)
 Benchmark.measure { method_call }.real
 ```
 
+### `Echo` decorator class
+```ruby
+ class Echo
+   def initialize(arg)
+     @subject = arg
+   end
+
+   def method_missing(name, *args, &blk)
+     ap name: name, args: args, caller: caller[0]
+     @subject.send(name, *args, &blk)
+   end
+ end
+```
+
 ### Rake Tasks
 ##### Using URL helpers
 ```ruby
