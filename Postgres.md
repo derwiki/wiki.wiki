@@ -42,7 +42,7 @@ $ psql
 psql (9.6.4)
 Type "help" for help.
 
-adam=# create role my_app_user with superuser password 'redacted';
+adam=# create role my_app_user with superuser login password 'redacted';
 ```
 
 All permissions: http://www.postgresql.org/docs/8.2/static/sql-alterrole.html
