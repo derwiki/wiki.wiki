@@ -36,6 +36,15 @@ postgres=# grant all privileges on database hired_development to hired ;
 postgres=# # create database hired_development owner hired ;
 ```
 
+##### Create new superuser
+```
+$ psql
+psql (9.6.4)
+Type "help" for help.
+
+adam=# create role my_app_user with superuser password 'redacted';
+```
+
 All permissions: http://www.postgresql.org/docs/8.2/static/sql-alterrole.html
 
 ### Common Problems
