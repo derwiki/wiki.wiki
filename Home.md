@@ -15,6 +15,7 @@
 - [strftime format](strfti.me)
 - [crontab guru](crontab.guru)
 - [Docker Cleanup Commands](https://www.calazan.com/docker-cleanup-commands/)
+- [Git Magic](https://crypto.stanford.edu/~blynn/gitmagic/)
 
 ### Database Resources
 - [[Postgres]]
