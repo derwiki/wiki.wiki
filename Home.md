@@ -30,6 +30,10 @@
 ### OS X
 - [[OS X]] - iTerm2 setup
 - [[Video Tools]] - Command line snippets for creating and manipulating videos
+- [Shell Tricks](https://github.com/herrbischoff/awesome-osx-command-line)
+
+### Python
+- [Porting Python 2 to 3](http://python3porting.com/improving.html)
 
 ### Performance
 - [[Rails Performance]] - General resources for speeding up Rails applications
