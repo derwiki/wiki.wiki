@@ -1,9 +1,21 @@
 ### list all function definitions
 ```
-ripgrep -o 'def [^\(]+' | grep def | cut -d' ' -f2 | sort | uniq
+egrep -r --include=*.py --exclude=venv/* -o 'def [^\(]+' * | grep def | cut -d' ' -f2 | egrep -v '^test_' | sort | uniq > defined.txt
 ```
 
 ### all standardly invoked functions
 ```
-egrep -ro --include=*.py --exclude=venv/* '\b([a-zA-Z0-9_]+)\(' * | cut -d':' -f2 | sed 's/.$//' | sort | uniq -c | sort -n
+grep -r --include=*.py --exclude=venv/* -v 'def ' * | egrep -o '\b([a-zA-Z0-9_]+)\('  | cut -d':' -f2 | sed 's/.$//' | sort | uniq > called.txt
+```
+
+### diff two CSVs
+```
+grep -v -F -x -f called.txt fns.txt > maybe-dead.txt
+```
+
+### altogether
+```
+egrep -r --include=*.py --exclude=venv/* -o 'def [^\(]+' * | grep def | cut -d' ' -f2 | egrep -v '^test_' | sort | uniq > defined.txt
+grep -r --include=*.py --exclude=venv/* -v 'def ' * | egrep -o '\b([a-zA-Z0-9_]+)\('  | cut -d':' -f2 | sed 's/.$//' | sort | uniq > called.txt
+grep -v -F -x -f called.txt fns.txt > maybe-dead.txt
 ```
