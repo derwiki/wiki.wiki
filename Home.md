@@ -40,3 +40,4 @@
 
 ### Photography Related
 - [[Timelape.sh]] - Code snippets to aide with stitching together a timelapse movie
+- [Reading CR2 in Python](https://stackoverflow.com/questions/2422050/raw-image-processing-in-python)
