@@ -31,6 +31,8 @@
 - [[OS X]] - iTerm2 setup
 - [[Video Tools]] - Command line snippets for creating and manipulating videos
 - [Shell Tricks](https://github.com/herrbischoff/awesome-osx-command-line)
+- `sips --resampleWidth 800 -s formatOptions 40 -s format jpeg in.png --out out.jpg`
+
 
 ### Python
 - [Porting Python 2 to 3](http://python3porting.com/improving.html)
