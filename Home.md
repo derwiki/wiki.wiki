@@ -38,6 +38,7 @@
 - [Porting Python 2 to 3](http://python3porting.com/improving.html)
 - [dtruss and Python3](https://gist.github.com/derwiki/96ad168e897f3159d51986618a9f7938)
 - [[virtualenv]]
+- [`itertools` recipes](https://docs.python.org/3/library/itertools.html#itertools-recipes)
 
 ### Performance
 - [[Rails Performance]] - General resources for speeding up Rails applications
