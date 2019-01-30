@@ -11,3 +11,8 @@ COPY engagements FROM 's3://redshift-bucket/records-backfill/' CREDENTIALS 'aws_
 ```SQL
 WHERE r.created_at > CURRENT_DATE - '1 month'::interval
 ```
+
+### Describe table
+```SQL
+SELECT * FROM PG_TABLE_DEF WHERE schemaname = 'public' AND tablename = 'tablename';
+```
