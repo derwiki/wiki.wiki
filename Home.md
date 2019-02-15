@@ -39,6 +39,7 @@
 - [dtruss and Python3](https://gist.github.com/derwiki/96ad168e897f3159d51986618a9f7938)
 - [[virtualenv]]
 - [`itertools` recipes](https://docs.python.org/3/library/itertools.html#itertools-recipes)
+- [[PythonAST]] using `ast` module to extract function names and docstrings
 
 ### Performance
 - [[Rails Performance]] - General resources for speeding up Rails applications
