@@ -11,3 +11,9 @@ Useful when debugging a form that shouldn't be submitting but is (like, if inter
 ```javascript
 window.onbeforeunload = function() { debugger; }
 ```
+
+#### Run individual jest test file
+```bash
+npm run test -- test/unit/client/coupons/controllers/EditCouponsCtrl.spec.m.js
+```
+To focus on just one test in the file, temporarily change `it` to `fit`.
