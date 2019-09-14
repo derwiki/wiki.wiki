@@ -1,3 +1,6 @@
+### one liners
+[ruby-one-liners](ruby-one-liners)
+
 ### Removing non-ASCII characters from a string
 This often comes up around regexes, storing in the database, etc.
 ```ruby
