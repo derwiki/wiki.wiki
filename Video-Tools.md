@@ -9,3 +9,9 @@ ffmpeg -framerate 6 -start_number 8225 -i 1D8A%04d.jpg -c:v libx264 -vf scale=25
 ```
 ffmpeg -i lyft-subscription-reactivate-button.mov -pix_fmt rgb24 lyft-subscription-reactivate-button.gif
 ```
+
+### Live feed from raspivid to mplayer
+```
+netcat -l -p 5000 | mplayer -fps 60 -cache 2048 -
+raspivid -vf -hf -t 0 -w 1280 -h 720 -o - | nc 192.168.1.49 5000
+```
