@@ -41,6 +41,7 @@
 - [`itertools` recipes](https://docs.python.org/3/library/itertools.html#itertools-recipes)
 - [[PythonAST]] using `ast` module to extract function names and docstrings
 - [[geohash]] working with lat/longs and geohash base32 representations
+- [[python-snippets]]
 
 ### Performance
 - [[Rails Performance]] - General resources for speeding up Rails applications
