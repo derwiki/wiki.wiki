@@ -6,6 +6,6 @@ python3 -m venv venv
 python -m pip install pip-tools
 echo starlette >> requirements.in
 echo uvicorn >> requirements.in
-pip-compile requirements.in > requirements3.txt
-pip install -r requirements.txt 
+pip-compile requirements.in > requirements.txt
+python -m pip install -r requirements.txt
 ```
