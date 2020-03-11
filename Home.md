@@ -3,6 +3,7 @@
 ### Programming Resources
 - [[Ruby]]
 - [[Rails]]
+- [[Python]]
 - [[Ruby Selenium]] - Sauce Labs
 - [[React]]
 - [[Rspec]]
