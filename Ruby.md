@@ -1,3 +1,11 @@
+### Running `bundler` at a specific version
+```
+$ gem install bundler -v '~> 1.0.0'
+Successfully installed bundler-1.0.22
+
+$ bundle _1.0.22_ install
+```
+
 ### one liners
 [ruby-one-liners](ruby-one-liners)
 
